@@ -1,6 +1,13 @@
 public class App {
     public static void main(String[] args) throws Exception {
-        System.out.println("Sveika pasaule! Ura!");
+        int musuPirmaisMainigais = 5;
+        double musuOtraisMainigais = 10.5;
+        float musuOtrsMainigais = 3.14f;
+        boolean musuTresaisMainigais = true;
+
+        musuTresaisMainigais = !musuTresaisMainigais;
+
+        System.out.println(musuTresaisMainigais);
     }
 
     // CMD/PowerShell:
