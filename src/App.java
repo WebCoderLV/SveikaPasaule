@@ -1,6 +1,6 @@
 public class App {
     public static void main(String[] args) throws Exception {
-        System.out.println("Sveika pasaule! Ura!");
+        System.out.println("Sveika pasaule! Ura! Ura! Ura!");
     }
 
     // CMD/PowerShell:
